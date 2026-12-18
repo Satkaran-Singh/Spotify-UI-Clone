@@ -4,7 +4,7 @@ A Spotify-inspired music player frontend built using HTML and CSS. This project 
 
 ## Live Demo
 
-Coming soon.
+[View Live Website](https://satkaran-singh.github.io/Spotify-UI-Clone/)
 
 ## Features
 
@@ -36,7 +36,14 @@ Spotify-UI-Clone/
 
 ## Screenshots
 
-Screenshots will be added soon.
+### Desktop View
+![Desktop View](screenshots/desktop.png)
+
+### Trending and Featured Charts
+![Trending and Featured Charts](screenshots/trending.png)
+
+### Mobile View
+![Mobile View](screenshots/mobile.png)
 
 ## Note
 
